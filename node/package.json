@@ -1,0 +1,1 @@
+{"description":"Calm live US-equities bot for predicted.gg (make.fun predicted-stocks-week-01)","engines":{"node":">=22"},"license":"MIT","name":"pekan-tenang-quant","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}

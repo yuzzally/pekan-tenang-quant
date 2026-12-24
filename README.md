@@ -1,7 +1,8 @@
 # Pekan Tenang Quant: five NYSE sessions, 13% gross cap, gamma-10 calm compounding
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--stocks--week--01-blue)](https://make.fun/c/predicted-stocks-week-01)
-[![repo](https://img.shields.io/badge/github-yuzzally%2Fpekan--tenang--quant-black)](https://github.com/yuzzally/pekan-tenang-quant)
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/yuzzally/pekan-tenang-quant/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/yuzzally/pekan-tenang-quant/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A live US-equities paper-trading bot for predicted.gg, built for the
